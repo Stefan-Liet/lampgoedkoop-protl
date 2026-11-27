@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+
+<html lang="nl"><head><style>/* Lampgoedkoop Pro — Brandbook — generated from tokens.json */
+:root, [data-theme="light"] {
+  --oranje: #f6931d; /* Merkoranje. Hoofdknop (CTA) met witte tekst, FAQ-plusjes, kleine merkaccenten. Vastgelegd: wit op oranje blijft (2,31:1, onder WCAG 4,5:1). Daarom: knoptekst altijd Poppins 600, minimaal 16 px, kort. Nooit oranje als tekstkleur op wit of licht (ook 2,31:1). */
+  --oranje-hover: #e5850f; /* Hover- en actieve staat van de oranje knop. Iets donkerder, witte tekst (2,73:1). Vastgelegd 23 nov 2026. */
+  --actieblauw: #1d80f6; /* Bestaande bestelacties: In winkelwagen, keuzehulp. Witte tekst (3,84:1), alleen 16 px/600. Hover en actieve staat: linkblauw (4,9:1). Niet voor lopende tekst of links. */
+  --linkblauw: #1a6fd6; /* Tekstlinks in lopende tekst, altijd onderstreept (4,9:1 op wit, 4,53:1 op lichtgrijs). Ook hover van de blauwe knop. Vastgelegd 23 nov 2026. */
+  --leigrijs: #55626a; /* Menubalk (met witte tekst, 6,28:1), ondersteunende tekst, iconen, labels in documenten. */
+  --logogrijs: #7a848a; /* Grijs van het logo (vastgelegd v1.1). Ook voor rustige randen van knoppen/velden en grote vormen. Niet voor tekst onder 24 px (3,82:1 op wit). */
+  --tekst: #333333; /* Koppen, lopende tekst, specificaties en prijzen (12,63:1 op wit, 11,69:1 op lichtgrijs). */
+  --lichtgrijs: #f6f6f6; /* Hero onder de menubalk (vastgelegd v1.1), rustige vlakken, USP-balk, tabelkoppen. */
+  --lijn: #e2e5e7; /* Haarlijnen: kaartranden, tabelregels, scheiding tussen blokken. Decoratief, draagt geen betekenis. Vastgelegd 23 nov 2026. */
+  --wit: #ffffff; /* Basis voor productbeeld, inhoud en tekst op oranje, blauw en leigrijs. */
+  --pro-accent: #172635; /* Alleen kleine iconen, korte labels (zoals accountniveau) en fijne lijnen. Nooit hero, menubalk, knop of groot vlak. */
+  --succes: #1e7b34; /* Op voorraad, bevestiging. Altijd met tekstlabel en icoon (5,33:1 op wit). Vastgelegd 23 nov 2026. */
+  --succes-vlak: #eaf4ec; /* Achtergrond van succesmeldingen, met tekst in succes (4,74:1). */
+  --waarschuwing: #8a5300; /* Beperkte voorraad, langere levertijd, betaling in beoordeling. Altijd met tekstlabel (6,33:1 op wit). Vastgelegd 23 nov 2026. */
+  --waarschuwing-vlak: #fff3e0; /* Achtergrond van waarschuwingen, met tekst in waarschuwing (5,77:1). */
+  --fout: #b3261e; /* Foutmeldingen en ongeldige velden. Altijd met tekstlabel (6,54:1 op wit). Vastgelegd 23 nov 2026. */
+  --fout-vlak: #fbeaea; /* Achtergrond van foutmeldingen, met tekst in fout (5,62:1). */
+  --geen: none; /* Kaarten en blokken: geen schaduw. */
+}
+:root {
+  --ruimte-1: 4px; /* Icoon en label, kleine tussenruimte. */
+  --ruimte-2: 8px; /* Binnen knoppen en badges, tussen label en veld. */
+  --ruimte-3: 12px; /* Tussen regels in een kaart. */
+  --ruimte-4: 16px; /* Binnenmarge van kaarten en velden; kolomafstand mobiel. */
+  --ruimte-5: 24px; /* Kolomafstand desktop; binnenmarge grote blokken. */
+  --ruimte-6: 32px; /* Tussen blokken binnen een sectie. */
+  --ruimte-7: 48px; /* Tussen secties (mobiel 32 px). */
+  --ruimte-8: 64px; /* Hero-binnenmarge en grote secties desktop. */
+  --container: 1440px; /* Maximale inhoudsbreedte. Raster: 12 kolommen desktop, 8 tablet, 4 mobiel. */
+  --hoek: 4px; /* Knoppen, velden en badges. Vastgelegd 23 nov 2026. */
+  --hoek-kaart: 8px; /* Kaarten, beeldblokken en grote vlakken: gelijk aan de huidige B2B-site (vastgelegd 23 nov 2026). 8 px is geschat uit screenshots; exacte waarde overnemen uit het Hyvä-thema. */
+  --hoek-0: 0px; /* Menubalk, USP-balk, tabellen en volle-breedte banden. */
+  --focus-lijn: 2px; /* Focusmarkering, alleen bij bediening met het toetsenbord (:focus-visible): outline van 2 px in tekst #333333; op de leigrijze menubalk in wit. Geen schaduw, geen blauw. Vastgelegd 23 nov 2026. */
+  --focus-afstand: 2px; /* Afstand tussen element en focuslijn (outline-offset). */
+  --font-sans: Poppins, Arial, sans-serif;
+  --font-email: Arial, Helvetica, sans-serif;
+  --text-campagnekop: 600 48px/1.15 var(--font-sans); /* Hero en campagnes. Mobiel 32 px. Max. één per pagina. */
+  --text-h1: 600 36px/1.2 var(--font-sans); /* Paginatitel. Mobiel 28 px. */
+  --text-h2: 600 24px/1.3 var(--font-sans); /* Sectiekop. Mobiel 22 px. */
+  --text-h3: 600 20px/1.35 var(--font-sans); /* Blok- en kaartkop. Mobiel 18 px. */
+  --text-body: 400 16px/1.5 var(--font-sans); /* Lopende tekst, 45–75 tekens per regel, links uitgelijnd. */
+  --text-spec: 400 14px/1.45 var(--font-sans); /* Specificaties, tabellen, SKU/EAN, kernspecificaties op productkaarten. Labels in 600. */
+  --text-knop: 600 16px/1.25 var(--font-sans); /* Knoppen en menubalk. Nooit kleiner dan 16 px. */
+  --text-label: 600 13px/1.3 var(--font-sans); /* Badges, veldlabels, accountniveau. Kort, nooit in hoofdletters. */
+  --text-klein: 400 13px/1.45 var(--font-sans); /* Voorwaarden bij een voordeel, voetnoten. Altijd in tekst of leigrijs. */
+  --text-mail-kop: 700 22px/1.3 var(--font-email); /* Kop in e-mail (Arial waar Poppins niet laadt). */
+  --text-mail-tekst: 400 15px/1.5 var(--font-email); /* Lopende tekst in e-mail. Documenten in print: 10,5–11,5 pt. */
+}
+</style><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>TL-buizen | Lampgoedkoop Pro | Productpagina v6</title><meta content="B2B-productmockup met directe TL-selectie, een ingang naar keuzehulp en vergelijking van lichtopbrengst." name="description"/><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/><style>
+/* Lampgoedkoop Pro - configurable TL prototype, revision 5.
+   Brand palette and type: supplied Lampgoedkoop Pro brandbook v1.2.
+   Supplied raster logo embedded; product imagery and extra variants remain illustrative. */
+:root {
+  --orange:#F6931D; --blue:#1D80F6; --slate:#55626A;
+  --ink:#333333; --soft:#F6F6F6; --white:#FFFFFF;
+  --line:#dfe3e6; --green:#19783c; --green-soft:#edf6ef;
+  --radius:6px; --font:'Poppins',Arial,Helvetica,sans-serif;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:20px; }
+body { margin:0; border-top:4px solid var(--slate); background:var(--white); color:var(--ink); font:400 14px/1.55 var(--font); }
+button,input,select,textarea { font:inherit; }
+button,a,summary,label.choice { -webkit-tap-highlight-color:transparent; }
+button,a { cursor:pointer; }
+a { color:var(--blue); text-underline-offset:3px; }
+a:hover { text-decoration:underline; }
+button { color:inherit; background:white; border:1px solid #aab3b8; border-radius:var(--radius); padding:10px 16px; font-weight:600; transition:background .15s,border-color .15s; }
+button:hover { border-color:var(--slate); }
+button:disabled { cursor:not-allowed; }
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+button,input,a { touch-action:manipulation; }
+[hidden] { display:none!important; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.icon { display:inline-block; width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; flex:none; vertical-align:middle; }
+.wrap { max-width:1360px; margin:auto; padding:0 32px; }
+h1,h2,h3,strong,b { font-weight:600; }
+h1 { font-size:32px; line-height:1.25; letter-spacing:-.6px; margin:8px 0; }
+h2 { font-size:22px; line-height:1.35; margin:0 0 12px; }
+h3 { font-size:18px; line-height:1.4; margin:16px 0 8px; }
+p { margin:12px 0; }
+.muted { color:var(--slate); font-size:12px; }
+.header { display:flex; align-items:center; gap:28px; padding-block:16px; }
+.logo { display:inline-flex; align-items:center; white-space:nowrap; text-decoration:none; }
+.logo-svg { display:block; width:228px; height:auto; }
+.search { display:flex; flex:1; min-width:140px; }
+.search input { width:100%; min-width:0; padding:10px 14px; border:1px solid #aab3b8; border-right:0; border-radius:6px 0 0 6px; background:white; }
+.search button { display:grid; place-items:center; padding:8px 14px; border-radius:0 6px 6px 0; background:var(--soft); }
+.headerlinks { display:flex; gap:24px; white-space:nowrap; }
+.headerlinks a { display:flex; align-items:center; gap:8px; color:var(--slate); font-size:13px; font-weight:600; text-decoration:none; }
+.headerlinks .icon { color:var(--orange); }
+.cart-count { display:inline-grid; place-items:center; min-width:23px; height:23px; background:var(--soft); border-radius:4px; font-size:12px; }
+nav { background:var(--slate); }
+nav .wrap { display:flex; gap:32px; overflow-x:auto; white-space:nowrap; scrollbar-width:thin; }
+nav a { display:flex; align-items:center; gap:8px; padding:12px 0; border-bottom:3px solid transparent; color:white; text-decoration:none; font-size:14px; font-weight:600; }
+nav a.active { border-color:var(--orange); }
+nav .icon { width:12px; height:12px; opacity:.8; }
+.crumb { color:var(--slate); font-size:12px; margin:16px 0 20px; }
+.crumb a { color:inherit; }
+.product { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:36px; align-items:start; }
+.left,.right { min-width:0; }
+.gallery { display:grid; grid-template-columns:64px minmax(0,1fr); gap:12px; }
+.thumbs { display:flex; flex-direction:column; gap:8px; }
+.thumbs button { display:grid; place-items:center; padding:4px; aspect-ratio:1; width:64px; border:1px solid var(--line); border-radius:4px; }
+.thumbs button.active { border-color:var(--orange); box-shadow:inset 0 0 0 1px var(--orange); }
+.thumbs svg { width:100%; height:100%; }
+.photo { position:relative; display:grid; place-items:center; width:100%; aspect-ratio:1.16; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:white; }
+.photo #art { position:absolute; inset:0; min-width:0; min-height:0; }
+.photo #art > svg { display:block; width:100%; height:100%; max-width:100%; max-height:100%; }
+.lamp-toggle { position:absolute; right:12px; top:12px; z-index:1; display:flex; align-items:center; gap:8px; padding:8px 12px; font-size:12px; border-color:var(--line); }
+.toggle-track { width:28px; height:16px; border-radius:12px; background:#aab3b8; padding:2px; }
+.toggle-track::after { content:''; display:block; width:12px; height:12px; background:white; border-radius:50%; transition:transform .15s; }
+.lamp-toggle[aria-pressed=true] .toggle-track { background:var(--orange); }
+.lamp-toggle[aria-pressed=true] .toggle-track::after { transform:translateX(12px); }
+.photo.on { background:radial-gradient(ellipse,#fff9e6,var(--soft)); }
+.photo.on .tube { filter:drop-shadow(0 0 16px var(--glow,#fff2ab)); }
+.photolabel { position:absolute; bottom:12px; left:12px; padding:3px 8px; border:1px solid var(--line); border-radius:4px; background:white; color:var(--slate); font-size:11px; }
+.photo-note { margin:8px 0 0 76px; font-size:11px; }
+.panel { padding:20px; margin-top:24px; border:1px solid var(--line); border-radius:var(--radius); }
+.tag { display:inline-flex; align-items:center; gap:6px; padding:3px 8px; border-radius:4px; color:var(--green); background:var(--green-soft); font-size:12px; font-weight:600; }
+.tag .icon { width:16px; height:16px; }
+.brand { color:var(--slate); background:var(--soft); font-size:11px; letter-spacing:.4px; }
+.subtitle { margin:0 0 6px; color:var(--slate); font-size:15px; }
+/* Compact variants: no large cards, numbered steps, or grey container. */
+.variants { background:white; padding:18px 20px 14px; }
+.variant-heading { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:4px; }
+.variant-heading h2 { margin:0; font-size:16px; }
+.variant-heading a { font-size:12px; text-decoration:none; }
+.variant-row { display:grid; grid-template-columns:88px minmax(0,1fr); align-items:center; gap:8px; margin:0; padding:10px 0; border:0; border-bottom:1px solid var(--line); min-width:0; }
+.variant-label { color:var(--slate); font-size:13px; }
+.choice-options { display:flex; flex-wrap:wrap; gap:8px; min-width:0; }
+.choice { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:36px; padding:7px 12px; color:var(--ink); border:1px solid #cbd1d5; border-radius:4px; background:white; cursor:pointer; font-size:13px; line-height:1.4; white-space:nowrap; }
+.choice input { position:absolute; width:1px; height:1px; clip:rect(0,0,0,0); overflow:hidden; }
+.choice.active { border-color:var(--orange); background:#fff9f0; box-shadow:inset 0 0 0 1px var(--orange); font-weight:600; }
+.choice:hover { border-color:var(--slate); }
+.choice:focus-within { outline:2px solid var(--blue); outline-offset:3px; }
+.choice.unavailable:not(.active) { color:#7a8389; background:var(--soft); }
+.color-dot { width:9px; height:9px; border:1px solid #00000018; border-radius:50%; }
+.choice-check { color:var(--orange); width:13px; height:13px; }
+.variant-note { margin:8px 0 0; font-size:11px; color:var(--slate); }
+/* Buying panel keeps the only inventory badge. */
+.purchase { margin-top:16px; }
+.selection-line { font-size:12px; color:var(--slate); }
+.selection-line b { color:var(--ink); }
+.price { margin-top:12px; font-size:32px; line-height:1.2; font-weight:600; letter-spacing:-.6px; }
+#stock { margin:12px 0 16px; }
+.tiers-label { display:block; margin-bottom:6px; font-size:13px; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th { padding:8px 10px; background:var(--slate); color:white; font-weight:600; text-align:left; }
+td { padding:8px 10px; border-bottom:1px solid var(--line); }
+th:not(:first-child),td:not(:first-child) { text-align:right; }
+tr.selected { background:var(--green-soft); }
+.hint { color:var(--green); font-size:12px; font-weight:600; }
+#tierHint { margin:8px 0 0; }
+.buyrow { display:flex; gap:12px; margin-top:16px; }
+.qty { display:flex; height:46px; border:1px solid #aab3b8; border-radius:6px; overflow:hidden; flex-shrink:0; }
+.qty button { width:36px; padding:8px 0; border:0; border-radius:0; color:var(--slate); font-size:18px; }
+.qty input { width:48px; text-align:center; border:0; border-inline:1px solid var(--line); border-radius:0; appearance:textfield; font-weight:600; min-width:0; }
+.qty input::-webkit-inner-spin-button { appearance:none; }
+.primary { display:flex; align-items:center; justify-content:center; gap:8px; flex:1; padding:10px 12px; min-height:46px; border:0; background:var(--blue); color:white; font-size:16px; font-weight:600; }
+.primary:hover { background:#126fdd; }
+.orange { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0; background:var(--orange); color:white; font-weight:600; }
+.orange:hover { background:#e58517; }
+.total-line { font-size:12px; margin:12px 0; }
+.total-line strong { font-size:14px; }
+.purchase-note { padding-top:12px; border-top:1px solid var(--line); }
+.purchase-note a { display:block; margin-top:4px; }
+/* Less repetitive contact content: one service panel, compact links. */
+.support { margin-top:28px; padding-top:24px; border-top:1px solid var(--line); }
+.support h3 { margin:0 0 8px; font-size:17px; }
+.support > p { margin:0 0 12px; color:var(--slate); font-size:13px; }
+.support .orange { min-height:42px; font-size:14px; }
+.contact-links { display:flex; flex-wrap:wrap; gap:8px 20px; margin:16px 0 6px; }
+.contact-links a { display:inline-flex; align-items:center; gap:7px; font-size:13px; text-decoration:none; }
+.contact-links .icon { color:var(--orange); width:17px; height:17px; }
+.service-promises { display:grid; gap:6px; padding:0; margin:16px 0 0; list-style:none; font-size:12px; }
+.service-promises li { display:flex; align-items:flex-start; gap:8px; }
+.service-promises .icon { width:17px; height:17px; margin-top:1px; color:var(--orange); }
+.specs { padding:0; margin-top:16px; overflow:hidden; }
+.specs header { background:var(--soft); color:var(--slate); font-size:13px; padding:9px 16px; font-weight:600; border-bottom:1px solid var(--line); }
+.specgrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.specgrid div { min-width:0; padding:8px 14px; border:0; }
+.specgrid small { display:block; font-size:11px; color:var(--slate); }
+.specgrid b { font-size:13px; }
+.notice { padding:12px 16px; background:var(--soft); border-radius:6px; margin-top:12px; font-size:12px; }
+.notice-title { display:flex; gap:8px; align-items:center; }
+.notice-title .icon { color:var(--orange); width:17px; height:17px; }
+.notice ul { margin:6px 0 0; padding-left:20px; }
+/* Small savings summary; calculation inputs open only on request. */
+.calc { margin:40px 0; border:1px solid var(--line); border-radius:6px; overflow:hidden; scroll-margin-top:20px; }
+.calc-overview { display:grid; grid-template-columns:minmax(170px,1fr) auto auto; align-items:center; gap:24px; padding:20px 24px; background:var(--soft); }
+.calc-heading { display:flex; align-items:center; gap:8px; }
+.calc-heading .icon { color:var(--orange); width:20px; height:20px; }
+.calc-heading h2 { margin:0; font-size:17px; }
+.calc-intro p { color:var(--slate); font-size:12px; margin:4px 0 0; }
+.calc-values { display:flex; align-items:center; gap:28px; }
+.calc-metric { min-width:0; }
+.calc-metric small { display:block; color:var(--slate); font-size:11px; }
+.calc-metric strong { font-size:20px; line-height:1.35; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.calc-metric.featured strong { font-size:28px; letter-spacing:-.7px; }
+.calc-toggle { display:flex; align-items:center; justify-content:center; gap:8px; border:1px solid #cbd1d5; padding:9px 12px; font-size:12px; color:var(--slate); }
+.calc-toggle .icon { width:14px; height:14px; transition:transform .15s; }
+.calc-toggle[aria-expanded=true] .icon { transform:rotate(180deg); }
+.calc-inputs { padding:20px 24px; border-top:1px solid var(--line); }
+.calc-inputs > p:first-child { margin-top:0; }
+.fields { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; }
+.fields label { color:var(--ink); font-size:12px; font-weight:600; }
+.field-input { display:flex; align-items:center; gap:4px; border:1px solid #aab3b8; border-radius:4px; margin-top:6px; padding:0 10px; }
+.field-input input { display:block; width:100%; min-width:0; border:0; border-radius:4px; padding:10px 0; color:var(--ink); font-size:14px; font-weight:400; background:transparent; }
+.field-input span { font-weight:400; color:var(--slate); font-size:11px; white-space:nowrap; }
+.calc-detail { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:16px; }
+.calc-detail p { margin:0; }
+.calc-method { margin:8px 0 0; color:var(--slate); font-size:11px; max-width:1000px; }
+/* Details remain available without unnecessary whitespace. */
+.tabs { display:flex; overflow-x:auto; border-bottom:1px solid var(--line); white-space:nowrap; scrollbar-width:thin; }
+.tabs button { border:0; border-bottom:3px solid transparent; border-radius:0; padding:12px 20px; background:white; color:var(--slate); font-size:14px; }
+.tabs button:first-child { padding-left:0; padding-right:24px; }
+.tabs button.active { color:var(--ink); border-bottom-color:var(--orange); }
+.tabbody { padding:24px 0 32px; min-height:0; }
+.tabbody h2 { font-size:22px; }
+.tabbody h3 { font-size:16px; margin:0 0 8px; }
+.tabbody p { margin:0 0 12px; }
+.tabbody ul { padding-left:20px; margin:0; }
+.tabbody table { max-width:740px; }
+.description-intro { max-width:880px; }
+.description-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:1120px; margin-top:20px; }
+.description-note { margin-top:16px!important; font-size:12px; color:var(--slate); }
+.footer { margin-top:16px; padding:32px 0 22px; background:var(--soft); border-top:1px solid var(--line); }
+.footer h3 { margin:0 0 12px; font-size:14px; }
+.footer a { display:block; width:fit-content; color:var(--ink); margin:4px 0; text-decoration:none; font-size:12px; }
+.footer-grid { display:grid; grid-template-columns:1.2fr 1fr 1fr 1fr; gap:36px; align-items:start; }
+.footer-brand { margin-bottom:18px; }
+.footer-brand .logo-svg { width:182px; }
+.footer-copy { color:var(--ink); font-size:12px; }
+.footer-copy p { margin:2px 0; }
+.footer-copy .label { margin-top:12px; font-weight:600; }
+.footer-copy .green-link { color:#00aa4f; text-decoration:none; }
+.newsletter { margin-top:24px; }
+.newsletter h3 { margin-bottom:6px; }
+.newsletter p { margin:0 0 12px; font-size:12px; }
+.newsletter-form { display:flex; gap:12px; flex-wrap:wrap; }
+.newsletter-form input { flex:1; min-width:180px; padding:12px 14px; border:1px solid #ced4d8; border-radius:4px; background:white; }
+.newsletter-form button { min-width:110px; border:0; background:var(--orange); color:white; }
+.footer-list a { margin:7px 0; font-size:13px; }
+.rating-wrap { margin-top:22px; }
+.trusted { display:flex; align-items:center; gap:12px; margin:8px 0 10px; }
+.trusted-badge { display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:#2f4858; color:white; font-size:22px; font-weight:600; font-style:italic; }
+.trusted-text { line-height:1; font-weight:600; color:#334a59; }
+.trusted-text span { display:block; }
+.stars { display:flex; align-items:center; gap:4px; color:#f39a1b; font-size:16px; }
+.stars .score { margin-left:8px; color:var(--slate); font-size:12px; }
+.footer-bottom { display:flex; justify-content:flex-end; margin-top:24px; }
+.payments { display:flex; gap:8px; flex-wrap:wrap; }
+.payments span { display:inline-flex; align-items:center; justify-content:center; min-width:44px; height:34px; padding:0 8px; border:1px solid #d8dcdf; border-radius:6px; background:white; font-size:11px; font-weight:600; color:#55626A; }
+.prototype-note { max-width:1360px; margin:24px auto 0; padding:16px 32px 0; border-top:1px solid var(--line); color:var(--slate); font-size:11px; }
+.mobiletitle { display:none; }
+dialog { width:480px; max-width:calc(100vw - 32px); max-height:calc(100dvh - 32px); overflow:auto; padding:24px; border:1px solid var(--line); border-radius:8px; }
+dialog::backdrop { background:#33333380; }
+dialog label { display:block; margin:12px 0; font-size:13px; }
+dialog input,dialog textarea { display:block; width:100%; margin-top:4px; padding:10px; border:1px solid #aab3b8; border-radius:4px; }
+.toast { position:fixed; bottom:24px; right:24px; z-index:10; max-width:calc(100vw - 32px); padding:14px 20px; border-radius:6px; background:var(--slate); color:white; font-size:13px; box-shadow:0 6px 24px #00000015; }
+@media(min-width:1500px) { h1 { font-size:36px; } }
+@media(max-width:1150px) {
+  .header { gap:20px; }
+  .headerlinks { gap:16px; }
+  .headerlinks .link-text { display:none; }
+  .product { gap:28px; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .gallery { grid-template-columns:1fr; }
+  .thumbs { flex-direction:row; order:2; }
+  .thumbs button { width:52px; }
+  .photo { aspect-ratio:1.1; }
+  .photo-note { margin-left:0; }
+  h1 { font-size:28px; }
+  .variant-row { grid-template-columns:76px minmax(0,1fr); }
+  .variants { padding-inline:16px; }
+  .choice { padding:7px 9px; }
+  .calc-overview { grid-template-columns:1fr auto; gap:16px; }
+  .calc-intro { grid-column:1/-1; }
+  .calc-values { gap:28px; }
+  .fields { gap:12px; }
+}
+@media(max-width:900px) {
+  .wrap { padding-inline:24px; }
+  .headerlinks .link-text { display:inline; }
+  .header { flex-wrap:wrap; gap:16px; }
+  .search { order:3; flex-basis:100%; }
+  .headerlinks { margin-left:auto; }
+  nav .wrap { gap:24px; }
+  .product { display:flex; flex-direction:column; gap:0; }
+  .left,.right { display:contents; }
+  .desktop-title { display:none; }
+  .mobiletitle { display:block; order:0; margin-bottom:16px; }
+  .gallery { order:1; width:100%; grid-template-columns:64px minmax(0,1fr); max-width:680px; align-self:center; }
+  .thumbs { order:0; flex-direction:column; }
+  .thumbs button { width:64px; }
+  .photo { aspect-ratio:1.55; }
+  .photo-note { order:2; width:100%; margin:8px 0 0; text-align:center; }
+  .variants { order:3; width:100%; margin-top:16px; }
+  .variant-row { grid-template-columns:100px minmax(0,1fr); }
+  .purchase { order:4; width:100%; margin-top:16px; }
+  .specs { order:5; width:100%; }
+  .notice { order:6; width:100%; }
+  .support { order:7; width:100%; }
+  .calc { margin:24px 0; }
+  .fields { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 20px; }
+  .footer-bottom { justify-content:flex-start; }
+  .description-grid { gap:24px; }
+}
+@media(max-width:600px) {
+  .wrap { padding-inline:16px; }
+  body { font-size:14px; }
+  .header { padding-block:12px; gap:12px; }
+  .logo-svg { width:170px; }
+  .headerlinks { gap:14px; }
+  .headerlinks a:first-child { display:none; }
+  .headerlinks .link-text { display:none; }
+  .search input { font-size:13px; }
+  nav a { font-size:12px; padding:10px 0; }
+  nav .wrap { gap:24px; }
+  .crumb { font-size:10px; margin:12px 0 16px; }
+  h1 { font-size:28px; }
+  .subtitle { font-size:13px; }
+  .mobiletitle .muted { font-size:11px; }
+  .gallery { grid-template-columns:minmax(0,1fr); gap:8px; }
+  .photo { aspect-ratio:1.32; }
+  .thumbs { order:2; flex-direction:row; justify-content:center; gap:8px; }
+  .thumbs button { width:48px; }
+  .photo-note { font-size:10px; }
+  .panel { padding:16px; }
+  .variants { padding:12px 16px; }
+  .variant-heading h2 { font-size:15px; }
+  .variant-heading a { font-size:11px; }
+  .variant-row { grid-template-columns:72px minmax(0,1fr); gap:6px; padding:8px 0; }
+  .variant-label { font-size:12px; }
+  .choice-options { gap:6px; }
+  .choice { min-height:44px; padding:8px 9px; font-size:12px; gap:4px; }
+  .choice-check { width:11px; height:11px; }
+  .color-dot { width:7px; height:7px; }
+  .variant-note { font-size:10px; }
+  .price { font-size:30px; }
+  .buyrow { gap:8px; }
+  .primary { font-size:14px; padding-inline:8px; }
+  .qty button { width:32px; }
+  .qty input { width:40px; }
+  .selection-line { font-size:11px; }
+  .total-line { font-size:11px; }
+  th,td { padding:8px; font-size:12px; }
+  .hint { font-size:11px; }
+  .specs { padding:0; }
+  .specgrid div { padding:8px 10px; }
+  .specgrid b { font-size:12px; }
+  .specgrid small { font-size:10px; }
+  .notice { font-size:11px; padding:12px; }
+  .support h3 { font-size:16px; }
+  .contact-links { gap:10px 16px; }
+  .calc-overview { padding:16px; grid-template-columns:1fr; gap:14px; }
+  .calc-intro { grid-column:auto; }
+  .calc-heading h2 { font-size:16px; }
+  .calc-values { display:grid; grid-template-columns:1.25fr .8fr 1fr; gap:12px; }
+  .calc-metric strong { font-size:17px; }
+  .calc-metric.featured strong { font-size:24px; }
+  .calc-metric small { font-size:10px; }
+  .calc-toggle { justify-self:start; border:0; padding:0; background:none; color:var(--blue); font-size:12px; min-height:24px; }
+  .calc-inputs { padding:16px; }
+  .fields { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .fields label { font-size:11px; }
+  .field-input { padding-inline:8px; }
+  .field-input input { font-size:16px; }
+  .tabs button { padding:10px 14px; font-size:12px; }
+  .tabs button:first-child { padding-right:14px; }
+  .tabbody { padding:20px 0 24px; }
+  .tabbody h2 { font-size:20px; }
+  .description-grid { grid-template-columns:1fr; gap:16px; margin-top:16px; }
+  .description-grid h3 { font-size:16px; }
+  .footer { padding-top:24px; }
+  .footer-grid { grid-template-columns:1fr; gap:24px; }
+  .footer a { font-size:11px; overflow-wrap:anywhere; }
+  .footer h3 { font-size:13px; }
+  .footer-brand .logo-svg { width:160px; }
+  .newsletter-form { flex-direction:column; align-items:stretch; }
+  .newsletter-form button { width:fit-content; }
+  .payments span { min-width:40px; height:32px; padding:0 6px; font-size:10px; }
+  .prototype-note { padding-inline:16px; font-size:10px; }
+  .toast { right:16px; bottom:16px; }
+}
+@media(max-width:380px) {
+  .logo { font-size:20px; }
+  .primary .icon { display:none; }
+  .headerlinks { gap:12px; }
+  h1 { font-size:26px; }
+  .variant-row { grid-template-columns:68px minmax(0,1fr); gap:6px; }
+  .choice { padding-inline:7px; font-size:11.5px; }
+  .variant-heading { align-items:center; }
+  .variant-heading a { font-size:10px; }
+  .calc-metric.featured strong { font-size:21px; }
+  .calc-metric strong { font-size:16px; }
+  .calc-values { gap:8px; }
+  .specgrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:350px) { .variant-row { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { transition:none!important; }
+}
+</style><style>
+/* Revision 4: footer reference, dynamic TL selection, brandbook v1.2. */
+:root { --orange:var(--oranje); --blue:var(--actieblauw); --slate:var(--leigrijs); --ink:var(--tekst); --soft:var(--lichtgrijs); --white:var(--wit); --line:var(--lijn); --green:var(--succes); --green-soft:var(--succes-vlak); --radius:var(--hoek); }
+a { color:var(--linkblauw); }
+button, input, select, textarea { border-radius:var(--hoek); }
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible { outline:2px solid var(--tekst); outline-offset:2px; }
+nav a:focus-visible { outline-color:white; }
+.choice:focus-within { outline:none; }
+.choice:has(input:focus-visible) { outline:2px solid var(--tekst); outline-offset:2px; }
+.primary:hover { background:var(--linkblauw); }
+.orange:hover { background:var(--oranje-hover); }
+.icon { stroke-width:2; }
+.header { gap:32px; padding-block:20px; }
+.header .logo { flex:0 0 auto; margin:0; padding:4px 0; }
+.brand-logo { width:210px; height:auto; display:block; }
+.crumb { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; margin:20px 0 28px; line-height:1.5; }
+.crumb [aria-current] { color:var(--tekst); }
+.product { gap:48px; }
+.panel { border-radius:var(--hoek-kaart); }
+.variants { margin-top:32px; padding:20px 24px 16px; }
+.variant-heading { margin-bottom:8px; }
+.variant-heading h2 { font-size:18px; }
+.variant-row { grid-template-columns:92px minmax(0,1fr); padding:10px 0; }
+.variant-row:last-child { border:0; }
+.choice { min-height:40px; border-radius:4px; }
+.choice.active { box-shadow:none; border-color:var(--oranje); background:var(--wit); }
+.choice.active::after { content:none; }
+.choice-options.tech-switch { display:inline-flex; flex-wrap:nowrap; width:fit-content; max-width:100%; gap:4px; padding:4px; background:var(--lichtgrijs); border-radius:4px; }
+.tech-switch .choice { border-color:transparent; background:transparent; min-height:36px; padding:7px 10px; }
+.tech-switch .choice.active { border-color:var(--logogrijs); background:var(--wit); }
+.variant-note { font-size:12px; line-height:1.5; margin-top:8px; }
+.specs { margin-top:32px; padding:0; }
+.specgrid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.specgrid div { padding:12px; }
+.specgrid small { font-size:12px; }
+.specgrid b { font-size:13px; }
+.purchase { margin-top:24px; padding:24px; }
+#stock { margin:16px 0 4px; }
+.demo-price-note { font-size:11px; margin:0 0 16px; }
+.support { margin-top:32px; padding-top:24px; }
+.support .orange { font-size:16px; min-height:44px; }
+.calc { margin:48px 0; }
+.calc-overview { gap:24px; padding:24px; }
+.calc-heading h2 { font-size:18px; }
+.calc-inputs { padding:24px; }
+.tabs button { min-height:44px; }
+.tabbody { padding:28px 0 32px; }
+.description-grid { gap:48px; margin-top:24px; }
+.description-grid li + li { margin-top:6px; }
+.description-grid .compatibility-heading { margin-top:20px; }
+.toast { box-shadow:none; border-radius:4px; }
+.footer { margin-top:16px; background:var(--wit); padding:48px 0 24px; }
+.footer-grid { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:48px; }
+.footer a { font-size:14px; line-height:1.55; margin:0; width:fit-content; color:var(--tekst); text-decoration:none; }
+.footer a:hover { text-decoration:underline; }
+.footer h2,.footer h3 { font-size:14px; line-height:1.5; margin:0 0 12px; font-weight:600; }
+.footer .footer-brand { display:block; margin:0 0 20px; }
+.footer-brand .brand-logo { width:240px; max-width:100%; height:auto; }
+.footer-copy { font-size:14px; }
+.footer-copy p { margin:0; }
+.footer-copy .label { font-size:13px; font-weight:600; margin:0 0 4px; }
+.footer-copy a { margin:4px 0 0; }
+.footer-copy a + .label { margin-top:16px; }
+.footer-copy h3 { margin:16px 0 4px; }
+.footer-copy .whatsapp-link { color:var(--succes); }
+.footer address { font-style:normal; line-height:1.7; }
+.footer-menu { margin:0; border:0; }
+.footer-menu > summary { list-style:none; font-size:14px; line-height:1.5; font-weight:600; margin:0 0 12px; cursor:default; }
+.footer-menu > summary::-webkit-details-marker { display:none; }
+.footer-menu > summary .icon { display:none; }
+.footer-links { display:grid; gap:8px; }
+.footer .rating-wrap { margin-top:24px; }
+.footer .rating-wrap h3 { margin-bottom:12px; }
+.trusted { margin:0 0 10px; gap:8px; }
+.trusted-badge { width:44px; height:44px; background:#2f4858; color:white; font-family:Georgia,serif; font-size:38px; line-height:1; font-style:italic; }
+.trusted-text { font-family:Arial,sans-serif; font-size:18px; line-height:1; font-weight:700; color:#2f4858; }
+.rating-placeholder { font-size:12px; line-height:1.5; color:var(--slate); margin:0; }
+.footer-bottom { display:grid; grid-template-columns:1fr 1fr; align-items:end; gap:48px; margin-top:48px; }
+.newsletter { margin:0; max-width:460px; }
+.newsletter h2 { margin-bottom:4px; }
+.newsletter p { font-size:14px; margin:0 0 16px; }
+.newsletter-form { display:flex; align-items:stretch; gap:12px; flex-wrap:nowrap; }
+.newsletter-form input { width:100%; flex:1; min-width:0; min-height:44px; font-size:14px; padding:10px 12px; border:1px solid var(--lijn); border-radius:4px; }
+.newsletter-form button { flex:none; border-radius:4px; min-height:44px; min-width:112px; padding:10px 16px; font-size:16px; }
+.payment-group { min-width:0; justify-self:end; }
+.payment-group > p { text-align:right; margin:8px 0 0; font-size:11px; color:var(--slate); }
+.payments { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.payments > span { min-width:44px; height:36px; padding:4px; border:1px solid var(--lijn); border-radius:4px; background:white; font-family:Arial,sans-serif; }
+.payments svg { width:40px; height:26px; }
+.payments .pay-visa { font-size:20px; font-style:italic; font-weight:700; color:#1636ae; padding-inline:6px; }
+.payments .pay-amex b { display:grid; align-content:center; text-align:center; height:26px; background:#176fa7; color:white; font-size:7px; line-height:1.2; padding:4px 2px; }
+.payments .pay-klarna b { font-size:10px; background:#ffc1d4; color:#101010; height:26px; padding:6px 4px; border-radius:2px; }
+.payments .pay-paypal { color:#003087; font-style:italic; font-size:11px; font-weight:700; padding-inline:6px; }
+.payments .pay-biller b { color:white; background:#023b39; height:26px; padding:4px 6px; font-size:12px; border-radius:2px; }
+.payments .pay-postnl b { color:white; background:#f57c00; width:26px; height:26px; border-radius:50%; display:grid; align-content:center; text-align:center; font-size:8px; }
+.prototype-note { font-size:12px; line-height:1.6; margin-top:32px; padding-top:16px; }
+@media(max-width:1150px) {
+ .header { gap:24px; }
+ .product { gap:32px; }
+ .variants { padding-inline:16px; }
+ .variant-row { grid-template-columns:76px minmax(0,1fr); }
+ .tech-switch .choice { padding-inline:6px; font-size:12px; }
+ .specgrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .footer-grid { gap:28px; }
+ .footer a { font-size:13px; }
+ .footer-bottom { gap:32px; }
+ .payments { justify-content:flex-end; }
+}
+@media(max-width:900px) {
+ .product { gap:0; }
+ .variants,.purchase,.specs,.support { margin-top:32px; }
+ .variant-row { grid-template-columns:100px minmax(0,1fr); }
+ .tech-switch .choice { font-size:13px; padding-inline:12px; }
+ .specgrid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .calc { margin:32px 0; }
+ .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; }
+ .footer-bottom { grid-template-columns:1fr; gap:24px; margin-top:32px; }
+ .payment-group { justify-self:start; }
+ .payment-group > p { text-align:left; }
+ .payments { justify-content:flex-start; }
+ .newsletter { max-width:480px; }
+}
+@media(max-width:600px) {
+ .header { gap:12px; padding-block:16px; }
+ .header .brand-logo { width:210px; }
+ .headerlinks { gap:8px; }
+ .headerlinks a { min-height:44px; }
+ .headerlinks #account { display:none; }
+ .crumb { font-size:11px; margin:16px 0 24px; gap:4px 6px; }
+ #crumbCurrent { flex-basis:100%; }
+ .variants { padding:16px; }
+ .variant-heading h2 { font-size:17px; }
+ .variant-row { grid-template-columns:1fr; align-items:start; gap:6px; padding-block:10px; }
+ .variant-label { font-size:13px; }
+ .choice { font-size:13px; min-height:44px; }
+ .choice-options { gap:8px; }
+ .choice-options.tech-switch { width:100%; }
+ .tech-switch .choice { flex:1; min-height:44px; font-size:13px; padding:8px 6px; }
+ .variant-note { font-size:12px; }
+ .purchase { padding:20px 16px; }
+ .purchase .primary { font-size:16px; }
+ .specgrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .calc-overview { padding:20px 16px; }
+ .calc-inputs { padding:20px 16px; }
+ .description-grid { gap:24px; }
+ .description-grid .compatibility-heading { margin-top:16px; }
+ .footer { padding-top:32px; }
+ .footer-grid { grid-template-columns:1fr; gap:0; }
+ .footer-contact { padding-bottom:24px; }
+ .footer .footer-brand { margin-bottom:20px; }
+ .footer-brand .brand-logo { width:240px; }
+ .footer-copy a { font-size:14px; }
+ .footer-menu { border-top:1px solid var(--lijn); }
+ .footer-menu > summary { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:54px; margin:0; padding:12px 0; cursor:pointer; }
+ .footer-menu > summary .icon { display:block; width:16px; height:16px; }
+ .footer-menu[open] > summary .icon { transform:rotate(180deg); }
+ .footer-links { gap:0; padding:0 0 12px; }
+ .footer-links a { display:flex; align-items:center; min-height:44px; font-size:14px; }
+ .footer .rating-wrap { margin-top:16px; padding-top:24px; border-top:1px solid var(--lijn); }
+ .footer-bottom { margin-top:32px; }
+ .newsletter { max-width:100%; }
+ .newsletter-form { flex-direction:row; }
+ .newsletter-form input { font-size:16px; }
+ .newsletter-form button { min-width:100px; font-size:16px; padding-inline:12px; }
+ .payments { gap:6px; }
+ .payments > span { min-width:40px; }
+ .prototype-note { font-size:11px; }
+}
+@media(max-width:360px) {
+ .header .brand-logo { width:200px; }
+ .headerlinks { margin-left:auto; }
+ .tech-switch .choice { font-size:12px; }
+ .primary { padding-inline:10px; }
+ .newsletter-form { flex-wrap:wrap; }
+ .newsletter-form input { flex-basis:100%; }
+}
+</style>
+<style id="revision-7">
+/* Revision 8: cleaner Lighto placement in title and purchase card. */
+.title-row { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+.title-row h1 { margin:0; }
+.title-logo { flex-shrink:0; }
+.title-logo img { display:block; width:110px; height:auto; margin-top:4px; }
+.purchase { position:relative; border:1px solid #d9e0e4; background:linear-gradient(180deg,#ffffff 0%, #fcfcfd 100%); box-shadow:0 18px 44px rgba(16,24,40,.08); }
+.purchase-head { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:16px; }
+.purchase-brand { display:flex; align-items:center; min-width:0; }
+.purchase-brand-logo { display:block; width:100px; height:auto; }
+.purchase-pricebox { padding:18px 18px 16px; border:1px solid #e4e9ec; border-radius:14px; background:linear-gradient(180deg,#ffffff 0%, #f9fbfc 100%); }
+.price-line { margin-top:0; gap:6px 10px; }
+.price-line .price { font-size:42px; letter-spacing:-1.1px; }
+.price-tax { font-size:24px; letter-spacing:-.2px; }
+.price-unit { font-size:14px; }
+.recycling-fee { margin-top:6px; font-size:12px; }
+.purchase-meta-line { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:14px; padding-top:14px; border-top:1px solid #edf1f3; }
+.purchase-meta-line .muted { font-size:12px; }
+.tiers-shell { margin-top:16px; padding:16px; border:1px solid #e4e9ec; border-radius:14px; background:#fff; }
+.tiers-label { margin-bottom:10px; font-size:13px; color:var(--slate); text-transform:none; }
+.tier-list { display:grid; gap:10px; }
+.tier-item { display:grid; grid-template-columns:minmax(0,1fr) auto auto; align-items:center; gap:14px; padding:12px 14px; border:1px solid #e8ecef; border-radius:12px; background:#fff; transition:border-color .15s ease, box-shadow .15s ease, background .15s ease; }
+.tier-item .tier-range { font-size:14px; font-weight:600; color:var(--ink); }
+.tier-item .tier-price { font-size:18px; font-weight:600; color:var(--ink); font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tier-item .tier-discount { font-size:12px; color:var(--slate); white-space:nowrap; }
+.tier-item.active { border-color:rgba(246,147,29,.35); background:linear-gradient(180deg,#fffaf3 0%, #fff 100%); box-shadow:0 10px 24px rgba(246,147,29,.12); }
+.tier-item.active .tier-discount { color:var(--orange); font-weight:600; }
+.tier-active-label { display:inline-flex; align-items:center; gap:6px; margin-left:10px; padding:3px 8px; border-radius:999px; background:#fff1dc; color:#a55d04; font-size:11px; font-weight:600; }
+.buyrow { align-items:stretch; gap:14px; margin-top:18px; }
+.qty { height:54px; border-color:#c7d0d6; border-radius:12px; background:white; }
+.qty button { width:42px; font-size:20px; }
+.qty input { width:54px; font-size:17px; }
+.primary { min-height:54px; border-radius:12px; box-shadow:0 12px 28px rgba(26,124,242,.24); }
+.total-line { display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:14px 0 0; padding-top:14px; border-top:1px solid #edf1f3; font-size:13px; }
+.total-line strong { font-size:20px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.purchase-note { margin-top:14px; padding-top:14px; }
+.purchase-note a { display:inline-flex; margin-top:6px; }
+@media(max-width:900px) {
+  .purchase-pricebox { padding:16px; }
+  .price-line .price { font-size:36px; }
+  .price-tax { font-size:20px; }
+}
+@media(max-width:600px) {
+  .title-row { flex-direction:column; gap:8px; }
+  .title-logo img { width:96px; }
+  .purchase { box-shadow:0 10px 28px rgba(16,24,40,.08); }
+  .purchase-brand-logo { width:92px; }
+  .tier-item { grid-template-columns:minmax(0,1fr) auto; grid-template-areas:'range price' 'discount discount'; }
+  .tier-item .tier-main { grid-area:range; }
+  .tier-item .tier-price { grid-area:price; font-size:17px; }
+  .tier-item .tier-discount { grid-area:discount; }
+  .buyrow { flex-direction:column; }
+  .qty { width:100%; }
+  .qty input { flex:1; width:auto; }
+  .primary { width:100%; }
+  .total-line { flex-direction:column; align-items:flex-start; gap:4px; }
+}
+</style><style id="revision-5">
+/* Revision 5: aligned purchase/service column and explicit tax basis. */
+.price-line {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:4px 10px;
+  margin-top:16px;
+}
+.price-line .price {
+  margin:0;
+  line-height:1.2;
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.price-tax {
+  font-size:18px;
+  line-height:1.3;
+  font-weight:600;
+  color:var(--tekst);
+  white-space:nowrap;
+}
+.price-unit {
+  font-size:13px;
+  color:var(--leigrijs);
+  white-space:nowrap;
+}
+.recycling-fee {
+  margin-top:6px;
+  font-size:12px;
+  line-height:1.5;
+  color:var(--leigrijs);
+}
+.support {
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  margin-top:32px;
+  padding:24px;
+  border:1px solid var(--lijn);
+  border-radius:var(--hoek-kaart);
+  background:var(--lichtgrijs);
+  min-width:0;
+}
+.support-offer {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+.support-offer-copy { flex:1; min-width:0; }
+.support h3 {
+  margin:0;
+  font-size:18px;
+  line-height:1.4;
+  font-weight:600;
+  color:var(--tekst);
+}
+.support-offer-copy p {
+  margin:6px 0 0;
+  font-size:13px;
+  line-height:1.6;
+  color:var(--leigrijs);
+}
+.support #quote {
+  flex:none;
+  padding:12px 16px;
+  min-height:46px;
+  font-size:16px;
+  line-height:1.35;
+  white-space:nowrap;
+}
+.support-advice {
+  padding-top:16px;
+  margin-top:16px;
+  border-top:1px solid var(--lijn);
+}
+.support-advice-heading {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:4px 12px;
+}
+.support h4 {
+  margin:0;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:600;
+  color:var(--tekst);
+}
+.support-hours {
+  margin:0;
+  font-size:12px;
+  line-height:1.5;
+  color:var(--leigrijs);
+}
+.support-contact-list {
+  display:grid;
+  grid-template-columns:1fr;
+  margin-top:8px;
+}
+.support-contact-list a {
+  display:grid;
+  grid-template-columns:20px 80px minmax(0,1fr);
+  align-items:center;
+  gap:10px;
+  min-width:0;
+  min-height:44px;
+  padding:6px 0;
+  font-size:14px;
+  line-height:1.45;
+  color:var(--tekst);
+  text-decoration:none;
+}
+.support-contact-list a > span { overflow-wrap:anywhere; }
+.support-contact-list .contact-label { font-size:13px; color:var(--leigrijs); }
+.support-contact-list .contact-value { text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; }
+.support-contact-list a:hover > span {
+  color:var(--linkblauw);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.support-contact-list .icon {
+  width:20px;
+  height:20px;
+  color:var(--leigrijs);
+}
+.support-email { grid-column:1/-1; }
+.support .service-promises {
+  display:grid;
+  gap:8px;
+  margin:20px 0 0;
+  padding:20px 0 0;
+  border-top:1px solid var(--lijn);
+  font-size:13px;
+  line-height:1.55;
+  list-style:none;
+}
+.support .service-promises li { gap:10px; }
+.support .service-promises .icon {
+  width:18px;
+  height:18px;
+  margin-top:1px;
+  color:var(--leigrijs);
+}
+.support .service-promises a { color:var(--leigrijs); }
+@media(min-width:901px) {
+  .product { align-items:stretch; }
+  .left,.right { display:flex; flex-direction:column; }
+  .left > .gallery,.left > .photo-note,.left > .variants { flex:none; }
+  .left > .specs { flex:1; display:flex; flex-direction:column; }
+  .left > .specs .specgrid { flex:1; }
+  .left > .specs .specgrid > div { display:flex; flex-direction:column; justify-content:center; }
+  .right > .desktop-title,.right > .purchase { flex:none; }
+  .right > .support { flex:1; }
+  .support .service-promises { margin-top:auto; }
+  .support-advice { margin-bottom:16px; }
+}
+@media(min-width:901px) and (max-width:1200px) {
+  .support-offer { display:block; }
+  .support #quote { margin-top:16px; width:100%; }
+  .support-advice-heading { display:block; }
+  .support-hours { margin-top:4px; }
+}
+@media(max-width:900px) {
+  .support { margin-top:32px; padding:24px; }
+}
+@media(max-width:600px) {
+  .support { padding:20px 16px; }
+  .support-offer { display:block; }
+  .support h3 { font-size:18px; }
+  .support #quote { width:100%; margin-top:16px; }
+  .support-advice-heading { display:block; }
+  .support-hours { margin-top:4px; }
+  .support-contact-list { column-gap:12px; }
+  .support-contact-list a { grid-template-columns:18px 70px minmax(0,1fr); font-size:13px; gap:8px; }
+  .support-contact-list .icon { width:18px; height:18px; }
+  .support .service-promises { font-size:12px; }
+  .price-tax { font-size:18px; }
+}
+@media(max-width:360px) {
+  .support-contact-list a { grid-template-columns:18px 60px minmax(0,1fr); }
+  .price-line { column-gap:8px; }
+}
+</style><style id="pdp-v6">
+/* Revision 6: optional guided selection, a direct B2B purchase path and fewer duplicates. */
+.variants { overflow:visible; }
+.choice-help {
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  margin:-20px -24px 20px; padding:18px 24px;
+  background:var(--lichtgrijs); border-bottom:1px solid var(--lijn);
+  border-radius:var(--hoek-kaart) var(--hoek-kaart) 0 0;
+}
+.choice-help-copy { min-width:0; }
+.choice-help h3 { font-size:16px; line-height:1.4; margin:0; }
+.choice-help p { font-size:13px; line-height:1.5; color:var(--leigrijs); margin:4px 0 0; }
+.choice-help-button {
+  display:inline-flex; align-items:center; justify-content:center; flex:none;
+  min-height:44px; padding:10px 14px; white-space:nowrap;
+  border:1px solid var(--linkblauw); border-radius:var(--hoek);
+  background:var(--wit); color:var(--linkblauw); font-size:16px; line-height:1.35;
+}
+.choice-help-button:hover { background:var(--lichtgrijs); border-color:var(--linkblauw); }
+.variant-heading { margin-bottom:0; }
+.variant-heading h2 { font-size:18px; }
+.variant-heading a { font-size:13px; text-decoration:underline; }
+.direct-selection { margin:6px 0 12px; color:var(--leigrijs); font-size:13px; line-height:1.5; }
+.variant-row { position:relative; grid-template-columns:104px minmax(0,1fr); gap:8px; }
+.variant-label { display:flex; align-items:center; gap:0; font-size:13px; line-height:1.5; }
+.choice { min-height:44px; font-size:14px; padding:9px 12px; }
+.choice.active { border-color:var(--oranje); font-weight:600; }
+.choice-check { width:14px; height:14px; color:var(--leigrijs); }
+.choice-options.tech-switch { gap:4px; }
+.tech-switch .choice { min-height:40px; font-size:13px; padding-inline:8px; }
+.type-info-button,.type-info-close {
+  display:inline-grid; place-items:center; flex:none; width:44px; height:44px;
+  padding:0; border:0; border-radius:var(--hoek); color:var(--leigrijs); background:transparent;
+}
+.type-info-button .icon { width:17px; height:17px; }
+.type-info-button:hover,.type-info-button[aria-expanded="true"],.type-info-close:hover { background:var(--lichtgrijs); }
+.type-info-close .icon { width:18px; height:18px; }
+.type-info-panel {
+  position:absolute; top:calc(100% + 4px); left:0; z-index:5; width:min(440px,100%);
+  padding:16px; background:var(--wit); border:1px solid var(--logogrijs);
+  border-radius:var(--hoek-kaart); color:var(--tekst); box-shadow:none; font-size:13px; line-height:1.55;
+}
+.type-info-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:-8px -8px 4px 0; }
+.type-info-head h3 { margin:0; font-size:16px; line-height:1.4; }
+.type-info-panel p { margin:12px 0 0; }
+.type-definitions { margin:4px 0 12px; }
+.type-definitions > div { display:flex; gap:16px; padding:5px 0; }
+.type-definitions dt { min-width:24px; font-weight:600; }
+.type-definitions dd { margin:0; }
+.type-current { margin-top:12px; padding-top:12px; border-top:1px solid var(--lijn); }
+.type-current p { margin-top:4px; }
+.output-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.output-choice { flex-direction:column; align-items:flex-start; justify-content:center; gap:4px; padding:10px 12px; min-width:0; white-space:normal; }
+.output-choice .choice-name { font-size:14px; font-weight:600; line-height:1.4; }
+.output-choice .choice-output { color:var(--leigrijs); font-size:13px; line-height:1.5; font-weight:400; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.output-choice .choice-output b { color:var(--tekst); }
+.output-choice.active { border-width:2px; padding:9px 11px; }
+.output-note { grid-column:2; margin:0; color:var(--leigrijs); font-size:13px; line-height:1.5; }
+.product-codes { font-size:14px; line-height:1.5; color:var(--leigrijs); overflow-wrap:anywhere; }
+.product-codes b { white-space:nowrap; color:var(--tekst); }
+.purchase .price-line { margin-top:0; }
+#stock { margin:16px 0; }
+.recycling-fee { font-size:13px; }
+.purchase .total-line { margin-bottom:12px; }
+.tabbody table th { background:var(--lichtgrijs); color:var(--tekst); width:40%; border-bottom:1px solid var(--lijn); }
+.calc-intro p { font-size:13px; }
+.tabbody .description-grid { margin-top:0; }
+.tabbody .description-grid p { max-width:66ch; }
+.choice-help-preview { margin:16px 0 20px; padding:16px; border:1px solid var(--lijn); border-radius:var(--hoek); background:var(--lichtgrijs); }
+.choice-help-preview p { margin:0; font-size:14px; }
+.choice-help-dialog .demo-label { font-size:13px; color:var(--leigrijs); margin:12px 0 0; }
+.choice-help-dialog h2 { padding-right:28px; }
+@media(min-width:901px) {
+  .left > .variants { margin-bottom:0; }
+  .right > .support { flex:0 0 auto; }
+  .support .service-promises { margin-top:16px; }
+}
+@media(min-width:901px) and (max-width:1150px) {
+  .choice-help { margin-inline:-16px; padding-inline:16px; align-items:flex-start; flex-direction:column; gap:12px; }
+  .variant-row { grid-template-columns:86px minmax(0,1fr); }
+  .variant-tech-row,.variant-output-row { grid-template-columns:1fr; }
+  .variant-output-row .output-note { grid-column:1; }
+  .variant-tech-row .tech-switch { width:100%; }
+  .variant-tech-row .tech-switch .choice { flex:1; }
+  .choice { padding-inline:9px; }
+}
+@media(max-width:900px) {
+  .choice-help { margin-inline:-16px; padding-inline:16px; }
+  .variant-row { grid-template-columns:104px minmax(0,1fr); }
+}
+@media(max-width:600px) {
+  .choice-help { flex-direction:column; align-items:stretch; gap:12px; margin:-16px -16px 20px; padding:16px; }
+  .choice-help-button { width:100%; }
+  .variant-row { grid-template-columns:80px minmax(0,1fr); gap:8px; padding-block:10px; }
+  .variant-tech-row,.variant-output-row,.variant-color-row { grid-template-columns:1fr; gap:6px; }
+  .variant-heading h2 { font-size:18px; }
+  .variant-heading a { font-size:13px; }
+  .variant-label { min-height:24px; }
+  .variant-type-row .variant-label { margin-top:-6px; margin-bottom:-6px; }
+  .type-info-button { margin-left:0; }
+  .output-note { grid-column:1; }
+  .choice { font-size:14px; min-height:44px; }
+  .tech-switch .choice { font-size:13px; min-height:44px; }
+  .output-choice { padding:10px; }
+  .output-choice.active { padding:9px; }
+  .product-codes { font-size:14px; }
+}
+@media(max-width:380px) {
+  .choice { padding-inline:8px; }
+  .tech-switch .choice { padding-inline:6px; font-size:12px; }
+  .output-choice .choice-name { font-size:13px; }
+  .output-choice .choice-output { font-size:12px; }
+  .variant-heading a { font-size:12px; }
+}
+</style></head><body><svg aria-hidden="true" height="0" style="position:absolute;overflow:hidden" width="0" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></symbol><symbol id="icon-phone" viewBox="0 0 24 24"><path d="M20 16.5v3a1.5 1.5 0 0 1-1.7 1.5A18.2 18.2 0 0 1 3 5.7 1.5 1.5 0 0 1 4.5 4h3l1.7 4-2.1 2.1a14 14 0 0 0 6.8 6.8l2.1-2.1z"></path></symbol><symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"></circle><circle cx="12" cy="12" r="10"></circle><path d="M5.8 19.5v-1a5.2 5.2 0 0 1 5.2-5.2h2a5.2 5.2 0 0 1 5.2 5.2v1"></path></symbol><symbol id="icon-cart" viewBox="0 0 24 24"><path d="M2 3h3l2.5 12h11L21 6H6"></path><circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol><symbol id="icon-box" viewBox="0 0 24 24"><path d="m12 3 9 5v9l-9 5-9-5V8zM3 8l9 5 9-5M12 13v9M7.5 5.5l9 5"></path></symbol><symbol id="icon-document" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h8"></path></symbol><symbol id="icon-message" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9.7 9.7 0 0 1-4-.9L3 21l1.8-5.5a8.5 8.5 0 1 1 16.2-4z"></path></symbol><symbol id="icon-mail" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 6 9 7 9-7"></path></symbol><symbol id="icon-truck" viewBox="0 0 24 24"><path d="M1 4h13v13H1zM14 9h4l4 4v4h-8"></path><circle cx="5.5" cy="18" r="2.5"></circle><circle cx="18.5" cy="18" r="2.5"></circle></symbol><symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"></path></symbol><symbol id="icon-warning" viewBox="0 0 24 24"><path d="m12 3 10 18H2zM12 9v5M12 17h.01"></path></symbol><symbol id="icon-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7z"></path></symbol>
+<symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7h.01"></path></symbol>
+<symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+</defs></svg><header class="wrap header"><a aria-label="Lampgoedkoop Pro" class="logo" href="#"><img alt="Lampgoedkoop Pro" class="brand-logo" height="44" src="data:image/png;base64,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" width="210"/></a><form class="search" id="search"><input aria-label="Zoeken" placeholder="Zoek op lamp, SKU of EAN"/><button aria-label="Zoeken"><svg aria-hidden="true" class="icon"><use href="#icon-search"></use></svg></button></form><div class="headerlinks"><a aria-label="Contact" href="#contact"><svg aria-hidden="true" class="icon"><use href="#icon-phone"></use></svg><span class="link-text">Contact</span></a><a aria-label="Account" href="#" id="account"><svg aria-hidden="true" class="icon"><use href="#icon-user"></use></svg><span class="link-text">Account</span></a><a aria-label="Winkelwagen" href="#" id="cart"><svg aria-hidden="true" class="icon"><use href="#icon-cart"></use></svg><span class="link-text">Winkelwagen</span><span class="cart-count" id="cartCount">0</span></a></div></header><nav><div class="wrap"><a href="#">LED-lampen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a class="active" href="#">TL-buizen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a href="#">PL-lampen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a href="#">Halogeen en gloeilampen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a href="#">Armaturen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a href="#">Toebehoren<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a><a href="#">Merken<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></a></div></nav><main class="wrap"><div aria-label="Kruimelpad" class="crumb" role="navigation">
+<a href="#">Home</a><span aria-hidden="true">/</span><a href="#variants">TL-buizen</a><span aria-hidden="true">/</span>
+<a href="#variants" id="crumbTech">LED TL</a><span aria-hidden="true">/</span><a href="#variants" id="crumbType">T8</a><span aria-hidden="true">/</span>
+<span id="crumbLength">120 cm</span><span aria-hidden="true">/</span><span aria-current="page" id="crumbCurrent">Lighto LED TL-buis T8</span></div><div class="product"><div class="mobiletitle" id="mobileTitle"></div><div class="left"><div class="gallery"><div class="thumbs" id="thumbs"></div><div class="photo" id="photo"><button aria-pressed="false" class="lamp-toggle" id="toggle">◯ Lamp uit</button><div id="art" style="width:100%;height:100%;display:grid;place-items:center"></div><span class="photolabel" id="photoLabel">Buis en starter</span></div></div><p class="muted photo-note">Illustratieve productweergave. De stand <em>Lamp aan</em> is een simulatie van de lichtkleur.</p><section aria-labelledby="variantTitle" class="panel variants" id="variants">
+<div aria-labelledby="choiceHelpTitle" class="choice-help">
+<div class="choice-help-copy">
+<h3 id="choiceHelpTitle">Hulp bij TL-vervanging?</h3>
+<p>Vind de juiste buis voor uw armatuur.</p>
+</div>
+<button aria-haspopup="dialog" class="choice-help-button" id="choiceHelp" type="button">Start keuzehulp</button>
+</div>
+<div class="variant-heading">
+<h2 id="variantTitle">Kies uw TL-buis</h2>
+<a data-tab="Specificaties" href="#details">Alle specificaties</a>
+</div>
+<p class="direct-selection">Specificaties bekend? Selecteer direct hieronder.</p>
+<div id="choices"></div>
+</section></div><div class="right"><div class="desktop-title" id="desktopTitle"></div><section class="panel purchase"><span class="sr-only" id="selection"></span><div class="purchase-head"><div class="purchase-brand" id="purchaseBrand"><img alt="Lighto" class="purchase-brand-logo" src="data:image/png;base64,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"/></div><p aria-live="polite" class="purchase-stock" id="stock"></p></div><div class="purchase-pricebox"><div class="price-line"><span class="price" id="price"></span><span class="price-tax">ex. btw</span><span class="price-unit">per stuk</span></div><div class="recycling-fee" id="recyclingFee">+ € 0,06 verwijderingsbijdrage per stuk</div></div><div class="tiers-shell"><strong class="tiers-label">Staffelprijzen ex btw</strong><div class="tier-list" id="tiers"></div></div><div class="buyrow"><label class="sr-only" for="quantity">Aantal stuks</label><div class="qty"><button aria-label="Aantal verminderen" id="minus">−</button><input aria-label="Aantal" id="quantity" inputmode="numeric" min="1" step="1" type="number" value="1"/><button aria-label="Aantal verhogen" id="plus">+</button></div><button class="primary" id="buy">🛒 In winkelwagen</button></div><p class="total-line"><span>Totaal ex. btw, incl. verwijderingsbijdrage</span><strong id="total"></strong></p><div class="muted purchase-note">Uw accountkorting ziet u in de winkelwagen. <a href="#calculator">Vergelijk verbruik en besparing</a></div></section><section aria-labelledby="supportTitle" class="support" id="contact">
+<div class="support-offer">
+<div class="support-offer-copy">
+<h3 id="supportTitle">Grotere aantallen?</h3>
+<p>Vraag een offerte voor uw aantallen.</p>
+</div>
+<button class="orange" id="quote" type="button"><svg aria-hidden="true" class="icon"><use href="#icon-document"></use></svg><span>Vraag een offerte aan</span></button>
+</div>
+<div class="support-advice">
+<div class="support-advice-heading">
+<h4>Hulp bij uw buiskeuze</h4>
+<p class="support-hours">Ma t/m vr 08:30–16:30</p>
+</div>
+<div class="support-contact-list">
+<a aria-label="Bel 024 799 24 24" class="support-phone" href="tel:+31247992424"><svg aria-hidden="true" class="icon"><use href="#icon-phone"></use></svg><span class="contact-label">Bellen</span><span class="contact-value">024 799 24 24</span></a>
+<a class="support-whatsapp" href="https://wa.me/31247992424" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="icon"><use href="#icon-message"></use></svg><span class="contact-label">WhatsApp</span><span class="contact-value">Stuur een bericht</span></a>
+<a class="support-email" href="mailto:pro@lampgoedkoop.nl"><svg aria-hidden="true" class="icon"><use href="#icon-mail"></use></svg><span class="contact-label">E-mail</span><span class="contact-value">pro@lampgoedkoop.nl</span></a>
+</div>
+</div>
+<ul class="service-promises">
+<li><svg aria-hidden="true" class="icon"><use href="#icon-truck"></use></svg><span>Voor 20:30 besteld, vandaag verzonden</span></li>
+<li><svg aria-hidden="true" class="icon"><use href="#icon-document"></use></svg><span>Betalen op rekening (30 dagen)</span></li>
+<li id="lightoGuarantee"><svg aria-hidden="true" class="icon"><use href="#icon-shield"></use></svg><span>Minimaal 3 jaar op Lighto. <a data-tab="Levering en betaling" href="#details">Productvoorwaarden</a></span></li>
+</ul></section></div></div><section aria-labelledby="calcTitle" class="calc" id="calculator">
+<div class="calc-overview">
+<div class="calc-intro"><div class="calc-heading"><svg aria-hidden="true" class="icon"><use href="#icon-bolt"></use></svg><h2 id="calcTitle">Uw stroombesparing</h2></div><p id="calcScenario"></p></div>
+<div aria-atomic="true" aria-live="polite" class="calc-values">
+<div class="calc-metric featured"><strong id="saving"></strong><small id="savingLabel">besparing per jaar, ex btw</small></div>
+<div class="calc-metric"><strong id="percent"></strong><small id="percentLabel">minder verbruik</small></div>
+<div class="calc-metric"><strong id="payback"></strong><small>terugverdientijd</small></div>
+</div>
+<button aria-controls="calcInputs" aria-expanded="false" class="calc-toggle" id="calcToggle"><span id="calcToggleLabel">Berekening aanpassen</span><svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></button>
+</div>
+<div class="calc-inputs" hidden="" id="calcInputs">
+<p class="muted">Bereken het verschil voor uw situatie. Uw keuze: <b id="calcSelection"></b>.</p>
+<div class="fields">
+<label for="cn">Aantal buizen<div class="field-input"><input id="cn" inputmode="numeric" min="1" step="1" type="number" value="1"/><span>stuks</span></div></label>
+<label for="hours">Branduren per dag<div class="field-input"><input id="hours" inputmode="decimal" max="24" min="0" step="0.5" type="number" value="7"/><span>uur</span></div></label>
+<label for="days">Dagen per week<div class="field-input"><input id="days" inputmode="numeric" max="7" min="0" step="1" type="number" value="5"/><span>dagen</span></div></label>
+<label for="rate">Stroomprijs ex btw<div class="field-input"><input id="rate" inputmode="decimal" min="0" step="0.01" type="number" value="0.31"/><span>€/kWh</span></div></label>
+<label for="old"><span id="oldLabelText">Vermogen referentieproduct</span><div class="field-input"><input id="old" inputmode="decimal" min="0" step="1" type="number" value="36"/><span>W</span></div></label>
+</div>
+<div class="calc-detail"><p class="muted" id="calcNote"></p><p class="muted">TL: <span id="oldkwh"></span> · LED: <span id="newkwh"></span> per jaar</p></div>
+<p class="calc-method">Indicatie op basis van 52 weken per jaar. Vul het systeemvermogen in als dit bekend is; een voorschakelapparaat kan extra stroom verbruiken. Terugverdientijd op basis van de staffelprijs bij het ingevulde aantal, inclusief verwijderingsbijdrage, exclusief btw en installatiekosten.</p>
+</div></section><section id="details"><div class="tabs" id="tabs" role="tablist"></div><div class="tabbody" id="tabbody" role="tabpanel"></div></section></main><footer class="footer"><div class="wrap" id="footer"><div class="footer-grid">
+<section aria-labelledby="footerContactTitle" class="footer-contact">
+<a aria-label="Lampgoedkoop Pro" class="footer-brand" href="#"><img alt="Lampgoedkoop Pro" class="brand-logo" height="44" src="data:image/png;base64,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" width="210"/></a>
+<h2 id="footerContactTitle">Contactgegevens</h2>
+<div class="footer-copy"><p class="label">Telefoon</p><a href="tel:+31247992424">024 799 24 24</a>
+<a class="whatsapp-link" href="https://wa.me/31247992424" rel="noopener noreferrer" target="_blank">Neem contact op via WhatsApp</a>
+<p class="label">E-mail</p><a href="mailto:pro@lampgoedkoop.nl">pro@lampgoedkoop.nl</a>
+<h3>Adresgegevens</h3><address>Mercuriusstraat 5<br/>6541 BM Nijmegen<br/>Nederland</address></div></section>
+<section class="footer-column"><details class="footer-menu" open=""><summary>Ons assortiment<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></summary><div class="footer-links">
+<a data-demo-link="" href="#">LED lampen</a><a data-demo-link="" href="#">LED filamentlampen</a>
+<a data-tech="led" href="#variants">LED TL-buizen</a><a data-tech="conv" href="#variants">TL-buizen</a>
+<a data-demo-link="" href="#">LED PL-lampen</a><a data-demo-link="" href="#">PL-lampen</a>
+<a data-demo-link="" href="#">Gasontladingslampen (HID)</a><a data-demo-link="" href="#">Smart lampen</a>
+<a data-demo-link="" href="#">Gloeilampen</a><a data-demo-link="" href="#">Halogeenlampen</a>
+</div></details></section>
+<section class="footer-column"><details class="footer-menu" open=""><summary>Zakelijk bestellen<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></summary><div class="footer-links">
+<a data-demo-link="" href="#">Zakelijke voordelen</a><a data-quote="" href="#contact">Offerte aanvragen</a>
+<a data-demo-link="" href="#">Installateurs &amp; onderhoud</a><a data-demo-link="" href="#">Vastgoedbeheerders &amp; VvE's</a>
+<a data-demo-link="" href="#">Horeca &amp; winkels</a><a data-demo-link="" href="#">Kantoorverlichting</a><a data-demo-link="" href="#">Kennisbank</a>
+</div></details></section>
+<section class="footer-column"><details class="footer-menu" open=""><summary>Over &amp; service<svg aria-hidden="true" class="icon"><use href="#icon-chevron"></use></svg></summary><div class="footer-links">
+<a data-demo-link="" href="#">Over Lampgoedkoop Pro</a><a href="#contact">Klantenservice</a>
+<a data-tab="Levering en betaling" href="#details">Voorraad &amp; levering</a><a data-demo-link="" href="#">Retouren</a>
+<a data-demo-link="" href="#">Veelgestelde vragen</a><a data-demo-link="" href="#">Algemene voorwaarden</a>
+</div></details><div class="rating-wrap"><h3>Klantwaardering</h3>
+<div aria-label="Ruimte voor Trusted Shops-beoordelingen" class="trusted"><span aria-hidden="true" class="trusted-badge">e</span><span class="trusted-text">TRUSTED<br/>SHOPS</span></div>
+<p class="rating-placeholder">Live beoordelingswidget<br/>nog niet gekoppeld.</p></div></section>
+</div>
+<div class="footer-bottom"><section aria-labelledby="newsletterTitle" class="newsletter"><h2 id="newsletterTitle">Schrijf u in voor de nieuwsbrief</h2><p>Nieuws en aanbiedingen voor uw bedrijf.</p>
+<form class="newsletter-form" id="newsletterForm"><label class="sr-only" for="newsletterEmail">Uw e-mailadres</label><input autocomplete="email" id="newsletterEmail" placeholder="Voer uw e-mailadres in" required="" type="email"/><button class="orange" type="submit">Inschrijven</button></form></section>
+<div aria-label="Voorbeeldweergave van betalen en bezorgen" class="payment-group">
+<div class="payments">
+<span aria-label="Bankoverschrijving" class="pay-bank"><svg aria-hidden="true" viewBox="0 0 44 20"><rect fill="#48a69c" height="10" rx="3" width="8" x="1" y="1"></rect><rect fill="#48a69c" height="10" rx="3" width="8" x="11" y="1"></rect><rect fill="#48a69c" height="10" rx="3" width="8" x="21" y="1"></rect><rect fill="#48a69c" height="10" rx="3" width="8" x="31" y="1"></rect><text fill="#55626a" font-size="6" text-anchor="middle" x="21" y="18">OVERBOEKING</text></svg></span>
+<span aria-label="Mastercard" class="pay-mc"><svg aria-hidden="true" viewBox="0 0 46 28"><circle cx="17" cy="12" fill="#eb001b" r="10"></circle><circle cx="29" cy="12" fill="#f79e1b" fill-opacity=".92" r="10"></circle><text fill="#333" font-size="5.5" text-anchor="middle" x="23" y="27">mastercard</text></svg></span>
+<span class="pay-visa">VISA</span><span class="pay-amex"><b>AMERICAN<br/>EXPRESS</b></span><span class="pay-klarna"><b>Klarna.</b></span>
+<span class="pay-paypal">PayPal</span><span class="pay-biller"><b>biller</b></span><span class="pay-postnl"><b>postnl</b></span>
+</div><p>Betaal- en verzendopties uit het ontwerp.</p></div></div></div><p class="prototype-note">Interactieve mockup · Productbeelden, variantdata, prijzen en voorraad zijn voorbeelden. Formulieren, beoordelingen en betalingen zijn niet live gekoppeld.</p></footer><dialog id="modal"><form method="dialog"><button aria-label="Sluiten" style="float:right">×</button></form><div id="modalContent"></div></dialog><div aria-live="polite" class="toast" hidden="" id="toast" role="status"></div>
+<script>function icon(name){return '<svg class="icon" aria-hidden="true"><use href="#icon-'+name+'"></use></svg>';}
+
+const $=id=>document.getElementById(id), euro=n=>n.toLocaleString('nl-NL',{style:'currency',currency:'EUR'}), num=n=>n.toLocaleString('nl-NL',{maximumFractionDigits:1});let tech='led',family='T8',length=120,color=4000,high=true,view=0,on=false,cart=[];const colors={3000:['warm wit','830','#ffd28e'],4000:['neutraal wit','840','#fff0c5'],6500:['daglicht','865','#d5e7ff']};const tlLabel=()=>tech==='led'?'LED TL':'Conventionele TL';const fitting=()=>family==='T8'?'G13 ('+family+', Ø 26 mm)':'G5 ('+family+', Ø 16 mm)';const convWatts=()=>family==='T8'?(length===120?36:18):(length===120?28:14);const ledWatts=()=>family==='T8'?(length===120?18:9):(length===120?16:8);const watts=()=>tech==='led'?ledWatts():convWatts();const lumens=()=>Math.round(watts()*(tech==='led'?(high?160:110):75));const stock=()=>{let base=tech==='led'?(family==='T8'?237:126):(family==='T8'?94:58);if(length===60)base=Math.round(base*0.58);if(tech==='led'&&!high)base=Math.round(base*0.82);return base;};const qty=()=>Math.max(1,Math.floor(+$('quantity').value||1));const prices=()=>{if(tech==='led'&&family==='T8'&&length===120&&high)return [3.51,3.17,2.98];let base;if(tech==='led'){base=family==='T8'?(high?3.51:3.08):(high?4.18:3.78);}else{base=family==='T8'?2.46:2.92;}if(length===60)base*=0.58;const discounts=tech==='led'?[1,.90,.85]:[1,.92,.88];return discounts.map(d=>Math.round(base*d*100)/100);};const tier=n=>n>=100?2:n>=25?1:0, unit=n=>prices()[tier(n)];
+const productName=()=>`${tech==='led'?'Lighto LED TL-buis':'Conventionele TL-buis'} ${family}`;
+function art(v){let tube=`<g class="tube" transform="${v===1?'translate(18 285) scale(.98 .35)':v===2?'translate(38 140) scale(1.4)':'translate(68 500) rotate(-45)'}"><rect x="0" y="-45" width="650" height="90" rx="43" fill="url(#body)" stroke="#d5d7d8"/><rect x="0" y="-45" width="100" height="90" rx="9" fill="url(#metal)"/><rect x="0" y="-45" width="43" height="90" rx="8" fill="#e4e5e5"/><path d="M-23 -19H0M-23 19H0" stroke="#8b8f91" stroke-width="8" stroke-linecap="round"/><text x="52" y="-7" font-size="8" fill="#777">${tech==='led'?'LIGHTO LED':'TL'} ${family}</text><text x="52" y="6" font-size="7" fill="#777">${watts()} W · ${color} K</text></g>`;let starter=`<g transform="${v===3?'translate(180 220) scale(2.8)':'translate(390 420)'}"><rect width="110" height="72" rx="12" fill="url(#metal)" stroke="#d2d6d7"/><path d="M110 20h14M110 51h14" stroke="#8e9699" stroke-width="7"/><text x="55" y="26" text-anchor="middle" font-size="13" fill="#6baba5">LIGHTO</text><text x="55" y="43" text-anchor="middle" font-size="9" fill="#6baba5">T5/T8 EM LED</text><text x="55" y="59" text-anchor="middle" font-size="12" fill="#6baba5">CE RoHS</text></g>`;return `<svg viewBox="0 0 580 580" aria-label="Illustratie ${tlLabel()} ${family}" role="img"><defs><linearGradient id="body" x2="0" y2="1"><stop stop-color="#d9dbdc"/><stop offset=".4" stop-color="#fdfdfd"/><stop offset="1" stop-color="#e3e4e5"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#aeb5b9"/><stop offset=".5" stop-color="#fafafa"/><stop offset="1" stop-color="#c5c9cb"/></linearGradient></defs>${v===3?'':tube}${tech==='led'&&family==='T8'&&(v===0||v===3)?starter:''}</svg>`}
+function gallery(){
+  const hasStarter=tech==='led'&&family==='T8';
+  if(view===3&&!hasStarter)view=0;
+  $('art').innerHTML=art(view);
+  const labels=[hasStarter?'Buis en starter':'TL-buis '+family,'Volledige buis','Detail fitting','LED-starter'];
+  $('thumbs').innerHTML=(hasStarter?[0,1,2,3]:[0,1,2]).map(v=>`<button type="button" class="${v===view?'active':''}" aria-label="${labels[v]}" aria-pressed="${v===view}" onclick="view=${v};gallery()">${art(v)}</button>`).join('');
+  $('photoLabel').textContent=labels[view];
+  $('photo').classList.toggle('on',on);$('photo').style.setProperty('--glow',colors[color][2]);
+  $('toggle').innerHTML='<span class="toggle-track" aria-hidden="true"></span><span>'+(on?'Lamp aan':'Lamp uit')+'</span>';
+  $('toggle').setAttribute('aria-pressed',on);
+}
+function choose(k,v){
+  if(k==='length')length=Number(v);
+  else if(k==='color')color=Number(v);
+  else if(k==='high')high=String(v)==='1'||v===true;
+  else if(k==='tech')tech=String(v);
+  else if(k==='family')family=String(v);
+  if(['tech','family','length'].includes(k))$('old').value=tech==='led'?convWatts():ledWatts();
+  render();
+  const control=document.querySelector('input[name="variant-'+k+'"][value="'+v+'"]');
+  if(control)control.focus({preventScroll:true});
+}
+function choices(){
+  const groups=[
+    {name:'Lampsoort',key:'tech',value:tech,options:[['led','LED TL'],['conv','Conventionele TL']]},
+    {name:'Type',key:'family',value:family,options:[['T5','T5'],['T8','T8']]},
+    {name:'Lengte',key:'length',value:length,options:[[60,'60 cm'],[120,'120 cm']]},
+    {name:'Lichtkleur',key:'color',value:color,options:Object.keys(colors).map(k=>[+k,k+' K'])}
+  ];
+  if(tech==='led')groups.push({name:'Uitvoering',key:'high',value:+high,options:[[0,'Standaard'],[1,'Hoog rendement']]});
+  $('choices').innerHTML=groups.map(g=>{
+    const isOutput=g.key==='high', isType=g.key==='family';
+    const infoButton=isType?`<button type="button" class="type-info-button" id="typeInfoButton" aria-label="Informatie over T5, T8 en de aansluiting" aria-expanded="false" aria-controls="typeInfoPanel">${icon('info')}</button>`:'';
+    const options=g.options.map(o=>{
+      const selected=String(o[0])===String(g.value);
+      const output=Math.round(ledWatts()*(Number(o[0])?160:110));
+      const full=g.key==='color'?o[1]+' '+colors[o[0]][0]+' ('+colors[o[0]][1]+')':isOutput?`${o[1]}, ${num(output)} lumen, ${ledWatts()} watt`:o[1];
+      const inner=isOutput?`<span class="choice-name">${o[1]}</span><span class="choice-output"><b>${num(output)} lm</b> &middot; ${ledWatts()} W</span>`:
+        `${g.key==='color'?`<span class="color-dot" style="background:${colors[o[0]][2]}" aria-hidden="true"></span>`:''}<span>${o[1]}</span>${selected&&g.key!=='color'?'<svg class="icon choice-check" aria-hidden="true"><use href="#icon-check"></use></svg>':''}`;
+      return `<label class="choice ${selected?'active':''} ${isOutput?'output-choice':''}" title="${full}"><input type="radio" name="variant-${g.key}" value="${o[0]}" ${selected?'checked':''} aria-label="${full}" onchange="choose('${g.key}',this.value)">${inner}</label>`;
+    }).join('');
+    return `<fieldset class="variant-row ${isType?'variant-type-row':''} ${isOutput?'variant-output-row':''} ${g.key==='tech'?'variant-tech-row':''} ${g.key==='color'?'variant-color-row':''}">
+      <legend class="sr-only">${g.name}</legend>
+      <div class="variant-label"><span aria-hidden="true">${g.name}</span>${infoButton}</div>
+      <div class="choice-options ${g.key==='tech'?'tech-switch':''} ${isOutput?'output-options':''}">${options}</div>
+      ${isOutput?'<p class="output-note">Hoog rendement: <b>'+Math.round((160/110-1)*100)+'% meer licht</b> bij hetzelfde vermogen.</p>':''}
+      ${isType?typeInfoMarkup():''}
+    </fieldset>`;
+  }).join('');
+}
+
+function typeInfoMarkup(){
+  const known=tech==='led'&&family==='T8'&&length===120&&color===4000&&high;
+  const note=known?'EM met LED-starter. Niet voor HF. Direct op 230 V alleen volgens de installatiehandleiding, na correcte aanpassing door een deskundige.':'De aansluiting is voor deze demo-variant nog niet gekoppeld. Controleer de productdocumentatie en het voorschakelapparaat; T5 of T8 alleen bepaalt niet of de buis past.';
+  return `<div class="type-info-panel" id="typeInfoPanel" role="region" aria-labelledby="typeInfoTitle" hidden>
+    <div class="type-info-head"><h3 id="typeInfoTitle">Type en aansluiting</h3><button class="type-info-close" type="button" id="typeInfoClose" aria-label="Sluit type-informatie">${icon('close')}</button></div>
+    <dl class="type-definitions"><div><dt>T5</dt><dd>G5-fitting &middot; &Oslash; 16 mm</dd></div><div><dt>T8</dt><dd>G13-fitting &middot; &Oslash; 26 mm</dd></div></dl>
+    <p>Controleer ook de exacte lengte en het voorschakelapparaat. T5 en T8 zijn niet onderling uitwisselbaar.</p>
+    <div class="type-current"><strong>${known?'Getoonde LED T8-voorbeeldvariant':'Uw geselecteerde uitvoering'}</strong><p>${note}</p></div>
+  </div>`;
+}
+
+function closeTypeInfo(restoreFocus=false){
+  const panel=$('typeInfoPanel'),button=$('typeInfoButton');
+  if(!panel||!button)return;
+  panel.hidden=true;button.setAttribute('aria-expanded','false');
+  if(restoreFocus)button.focus({preventScroll:true});
+}
+
+function render(){
+  const badge=stock()?`<span class="tag">${icon('box')} Op voorraad: ${stock()} stuks</span>`:`<span class="tag" style="color:#a13d1c;background:#fff0e7">Niet op voorraad</span>`;
+  const skuText=(tech==='led' && family==='T8' && length===120 && color===4000 && high) ? 'SKU <b>700015</b> · EAN <b>6097725545538</b>' : 'SKU / EAN: demo-variant';
+  const title=`${tech==='led'?`<div class="title-row"><h1>${tech==='led'?'Lighto LED TL-buis':'Conventionele TL-buis'} ${family}</h1><div class="title-logo"><img alt="Lighto" src="data:image/png;base64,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"/></div></div>`:`<h1>${tech==='led'?'Lighto LED TL-buis':'Conventionele TL-buis'} ${family}</h1>`}<p class="subtitle">${length} cm · ${watts()} W · ${num(lumens())} lm · ${color} K ${colors[color][0]} (${colors[color][1]})</p><div class="product-codes">${skuText}</div>`;
+  $('desktopTitle').innerHTML=$('mobileTitle').innerHTML=title;
+  $('crumbLength').textContent=length+' cm';
+  $('crumbTech').textContent=tlLabel();$('crumbType').textContent=family;
+  $('crumbCurrent').textContent=productName();
+  document.title=productName()+' | '+length+' cm | Lampgoedkoop Pro';
+  $('lightoGuarantee').hidden=tech!=='led';
+  $('purchaseBrand').style.display=tech==='led'?'flex':'none';
+  $('skuInline').innerHTML=skuText;
+  $('calcTitle').textContent=tech==='led'?'Uw stroombesparing':'Besparen met LED';
+  $('selection').textContent=`${tlLabel()} · ${family} · ${length} cm · ${color} K ${colors[color][0]}${tech==='led' ? ' · '+(high?'hoog rendement':'standaard') : ''}`;
+  $('stock').innerHTML=badge;
+  $('oldLabelText').textContent=tech==='led'?'Vermogen conventionele TL':'Vermogen LED alternatief';
+  $('calcSelection').textContent=`${tlLabel()} ${family}, ${length} cm, ${watts()} W, ${color} K`;
+  choices();gallery();purchase();tab(activeTab)
+}
+
+
+function purchase(){
+  let n=qty(),t=tier(n);
+  $('price').textContent=euro(unit(n));
+  $('tiers').innerHTML=prices().map((p,i)=>{ const active=i===t; const discount=i===0?'Geen staffelkorting':Math.round((1-p/prices()[0])*100)+'% voordeel'; return `<div class="tier-item ${active?'active':''}"><div class="tier-main"><span class="tier-range">${['1–24','25–99','100 of meer'][i]}${active?'<span class="tier-active-label">Actief</span>':''}</span></div><span class="tier-price">${euro(p)}</span><span class="tier-discount">${discount}</span></div>`; }).join('');
+  $('total').textContent=euro(n*(unit(n)+.06));
+  $('buy').disabled=!stock()||n>stock();
+  $('buy').style.opacity=$('buy').disabled?.55:1;
+  $('buy').innerHTML=!stock()?'Niet op voorraad':n>stock()?'Onvoldoende voorraad':icon('cart')+'<span>In winkelwagen</span>';
+  $('cn').value=n;
+  calc();
+}
+
+
+function calc(){
+  const finite=(id,fallback=0)=>{const v=Number($(id).value);return Number.isFinite(v)?v:fallback;};
+  const n=Math.max(1,Math.floor(finite('cn',1))),h=Math.min(24,Math.max(0,finite('hours'))),d=Math.min(7,Math.max(0,finite('days'))),r=Math.max(0,finite('rate')),reference=Math.max(0,finite('old'));
+  const current=watts();
+  const oldUse=tech==='led'?reference:current;
+  const newUse=tech==='led'?current:reference;
+  const a=n*h*d*52*oldUse/1000,b=n*h*d*52*newUse/1000,diff=a-b,s=diff*r,cost=n*(unit(n)+.06);
+  $('calcScenario').textContent=tech==='led' ? `Indicatie: ${n} ${n===1?'buis':'buizen'} · vergelijking met conventionele ${family} TL` : `Indicatie: ${n} ${n===1?'buis':'buizen'} · vergelijking met LED alternatief ${family}`;
+  $('saving').textContent=euro(Math.abs(s));
+  $('savingLabel').textContent=s<0?'meerkosten per jaar, ex btw':(tech==='led'?'besparing per jaar, ex btw':'mogelijke besparing per jaar');
+  $('percent').textContent=a>0?num(Math.abs(diff)/a*100)+'%':'—';
+  $('percentLabel').textContent=diff<0?'meer verbruik':'minder verbruik';
+  const months=s>0 && tech==='led' ? cost/s*12 : Infinity;
+  $('payback').textContent=!Number.isFinite(months)?'n.v.t.':months<1?'< 1 maand':Math.max(1,Math.round(months))+(Math.round(months)===1?' maand':' maanden');
+  $('oldkwh').textContent=num(a)+' kWh';
+  $('newkwh').textContent=num(b)+' kWh';
+  $('calcNote').textContent=tech==='led' ? `${num(Math.abs(diff))} kWh ${diff<0?'meer':'minder'} per jaar. Lampkosten ${euro(cost)} ex btw.` : `${num(Math.abs(diff))} kWh verschil per jaar bij overstap naar LED.`;
+}
+
+
+
+function compatibilityText(){
+  if(tech==='led'&&family==='T8'&&length===120&&color===4000&&high)return 'Voor de getoonde LED T8-voorbeeldvariant: voor een conventioneel voorschakelapparaat (EM), met LED-starter. Niet geschikt voor een elektronisch voorschakelapparaat (HF). Direct op 230 V alleen na correcte aanpassing door een deskundige volgens de installatiehandleiding.';
+  return 'Controleer fitting, exacte lengte, vermogen en het voorschakelapparaat aan de hand van uw huidige buis en de installatiehandleiding. Voor deze demo-variant is de artikelcompatibiliteit nog niet gekoppeld. Ga niet uit van uitwisselbaarheid op basis van alleen T5 of T8.';
+}
+
+const tabs=['Beschrijving','Specificaties','Documenten','Levering en betaling'];
+let activeTab=tabs[0];
+function tab(name){
+  activeTab=tabs.includes(name)?name:tabs[0];
+  $('tabs').innerHTML=tabs.map((t,i)=>`<button role="tab" id="tab-${i}" aria-controls="tabbody" tabindex="${t===activeTab?0:-1}" aria-selected="${t===activeTab}" class="${t===activeTab?'active':''}" onclick="tab('${t}')">${t}</button>`).join('');
+  const contents={
+    'Beschrijving':`<div class="description-grid"><div><h2>Vervanging en onderhoud</h2><p>Vergelijk de opdruk, afmetingen en aansluiting met uw huidige buis. Stem bij vervanging ook de lichtkleur en lichtopbrengst af op de bestaande verlichting.</p><p>Het tabblad Specificaties bevat de technische gegevens van de gekozen uitvoering. De bijbehorende productdocumentatie is leidend voor installatie en toepassing.</p></div><div><h3>Past deze buis in uw armatuur?</h3><p>${compatibilityText()}</p></div></div>`,
+    'Specificaties':`<h2>Technische specificaties</h2><table>${[['Lampsoort',tlLabel()],['Type',family],['Lengte',length+' cm'],['Vermogen',watts()+' W'],['Lichtopbrengst',num(lumens())+' lm'],['Lichtkleur',color+' K ('+colors[color][1]+')'],['Rendement',tech==='led'?(high?'160 lm/W':'110 lm/W'):'ca. 75 lm/W'],['Fitting',fitting()]].map(x=>`<tr><th scope="row">${x[0]}</th><td>${x[1]}</td></tr>`).join('')}</table>`,
+    'Documenten':'<h2>Productdocumenten</h2><p>Datasheet, installatiehandleiding en energielabel zijn nog niet toegevoegd aan deze demo.</p>',
+    'Levering en betaling':`<h2>Levering en betaling</h2><p>Voor 20:30 besteld, vandaag verzonden. Zakelijke klanten kunnen onder voorwaarden op rekening betalen (30 dagen). ${tech==='led'?'Minimaal 3 jaar garantie op Lighto volgens de productvoorwaarden.':''}</p><p class="muted">Voorbeeldvoorwaarden; niet gekoppeld aan een live webshop.</p>`
+  };
+  $('tabbody').innerHTML=contents[activeTab];
+  $('tabbody').setAttribute('aria-labelledby','tab-'+tabs.indexOf(activeTab));
+  $('tabbody').setAttribute('tabindex','0');
+}
+
+function modal(html){$('modalContent').innerHTML=html;const heading=$('modalContent').querySelector('h2');if(heading){heading.id='modalTitle';$('modal').setAttribute('aria-labelledby','modalTitle');}$('modal').showModal()}function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(window.tt);window.tt=setTimeout(()=>$('toast').hidden=true,3500)}$('toggle').onclick=()=>{on=!on;gallery()};$('minus').onclick=()=>{$('quantity').value=Math.max(1,qty()-1);purchase()};$('plus').onclick=()=>{$('quantity').value=qty()+1;purchase()};$('quantity').oninput=purchase;$('quantity').onblur=()=>{const corrected=qty();if($('quantity').value!==String(corrected)){$('quantity').value=corrected;purchase()}};['cn','hours','days','rate','old'].forEach(id=>$(id).oninput=calc);$('buy').onclick=()=>{if($('buy').disabled)return;cart.push({name:`${tlLabel()} ${family} ${length} cm / ${color} K${tech==='led'?' / '+(high?'hoog rendement':'standaard'):''}`,n:qty(),total:qty()*(unit(qty())+.06)});$('cartCount').textContent=cart.reduce((a,x)=>a+x.n,0);toast('Toegevoegd aan uw winkelwagen (demo)')};$('cart').onclick=e=>{e.preventDefault();modal('<h2>Winkelwagen</h2>'+ (cart.length?cart.map(x=>`<p>${x.n} × ${x.name}<br><b>${euro(x.total)}</b></p>`).join('')+`<hr><b>Totaal ${euro(cart.reduce((a,x)=>a+x.total,0))} ex btw</b><p>Demo: afrekenen is niet beschikbaar.</p><button onclick="cart=[];document.getElementById('cartCount').textContent=0;document.getElementById('modal').close()">Winkelwagen legen</button>`:'<p>Uw winkelwagen is leeg.</p>'))};$('quote').onclick=()=>modal(`<h2>Vraag een offerte aan</h2><p>${qty()} × ${$('selection').textContent}</p><form id="quoteForm"><label>Bedrijfsnaam<input required></label><label>E-mailadres<input type="email" required></label><label>Toelichting<textarea rows="3"></textarea></label><button class="orange">Offerte aanvragen (demo)</button></form>`);$('modal').addEventListener('submit',e=>{if(e.target.id==='quoteForm'){e.preventDefault();$('modal').close();toast('Offerteformulier getest; er is niets verzonden.')}});$('account').onclick=e=>{e.preventDefault();modal('<h2>Zakelijk account</h2><p>Inloggen is niet gekoppeld in deze mockup.</p>')};$('search').onsubmit=e=>{e.preventDefault();toast('Zoekfunctie is een demo; er is geen productcatalogus gekoppeld.')};document.querySelectorAll('[data-tab]').forEach(a=>a.onclick=()=>tab(a.dataset.tab));document.querySelectorAll('a[href="#"]').forEach(a=>{if(!a.id)a.onclick=e=>{e.preventDefault();toast('Voorbeeldnavigatie')}});
+$('calcToggle').onclick=()=>{
+  const open=$('calcToggle').getAttribute('aria-expanded')!=='true';
+  $('calcToggle').setAttribute('aria-expanded',String(open));
+  $('calcInputs').hidden=!open;
+  $('calcToggleLabel').textContent=open?'Berekening sluiten':'Berekening aanpassen';
+};
+$('tabs').addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  e.preventDefault();let i=tabs.indexOf(activeTab);
+  i=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+  tab(tabs[i]);document.querySelector('#tabs [aria-selected="true"]').focus();
+});
+$('tabs').addEventListener('click',e=>{const t=e.target.closest('[role="tab"]');if(t){document.querySelector('#tabs [aria-selected="true"]').focus({preventScroll:true});}});
+$('modal').addEventListener('click',e=>{if(e.target===$('modal')){const r=$('modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close();}});
+['cn','hours','days','rate','old'].forEach(id=>$(id).addEventListener('blur',()=>{
+  const input=$(id),min=Number(input.min)||0,max=input.max?Number(input.max):Infinity;
+  let value=Number(input.value);if(!Number.isFinite(value))value=min;
+  value=Math.max(min,Math.min(max,value));if(id==='cn')value=Math.floor(value);
+  input.value=value;calc();
+}));
+
+$('newsletterForm').addEventListener('submit',event=>{
+  event.preventDefault();toast('Dit is een demo. Uw e-mailadres is niet opgeslagen of verzonden.');
+});
+document.querySelectorAll('[data-tech]').forEach(link=>link.addEventListener('click',()=>choose('tech',link.dataset.tech)));
+document.querySelectorAll('[data-quote]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();$('quote').click();}));
+const footerMedia=window.matchMedia('(max-width:600px)');
+function syncFooter(){document.querySelectorAll('.footer-menu').forEach(details=>{details.open=!footerMedia.matches;});}
+syncFooter();footerMedia.addEventListener('change',syncFooter);
+document.querySelectorAll('.footer-menu > summary').forEach(summary=>summary.addEventListener('click',event=>{if(!footerMedia.matches)event.preventDefault();}));
+
+
+// The guide is an explicit visual placeholder, not an implemented recommendation engine.
+$('choiceHelp').addEventListener('click',()=>{
+  closeTypeInfo();
+  modal(`<div class="choice-help-dialog"><h2>Keuzehulp voor TL-vervanging</h2><p>Hier komt de keuzehulp voor het herkennen van uw huidige buis en het controleren van de aansluiting.</p><div class="choice-help-preview"><p><b>Alleen de ingang is vormgegeven.</b><br>De vragen en het productadvies zijn nog niet uitgewerkt.</p></div><button class="choice-help-button" type="button" id="backToSelection">Terug naar selectie</button></div>`);
+  $('backToSelection').addEventListener('click',()=>{
+    $('modal').close();
+    const selected=document.querySelector('input[name="variant-tech"]:checked');
+    if(selected)selected.focus();
+  });
+});
+$('choices').addEventListener('click',event=>{
+  if(event.target.closest('#typeInfoButton')){
+    const button=$('typeInfoButton'),panel=$('typeInfoPanel'),open=button.getAttribute('aria-expanded')!=='true';
+    button.setAttribute('aria-expanded',String(open));panel.hidden=!open;
+  }else if(event.target.closest('#typeInfoClose'))closeTypeInfo(true);
+});
+document.addEventListener('click',event=>{
+  const panel=$('typeInfoPanel');
+  if(panel&&!panel.hidden&&!event.target.closest('.variant-type-row'))closeTypeInfo();
+});
+document.addEventListener('keydown',event=>{
+  const panel=$('typeInfoPanel');
+  if(event.key==='Escape'&&panel&&!panel.hidden){event.preventDefault();closeTypeInfo(true);}
+});
+
+render();
+</script></body></html>
